@@ -8,7 +8,7 @@ You can select from the colours offered by Material-UI Color Palette http://www.
 
 ![material_UI_themes_1](https://preview.ibb.co/cePgtx/material_ui_themes_1.png)
 
-Set the colour of your choice in 'WimoTheme.js' (src/styles/WimoTheme.js) as shown
+Set the color of your choice in 'WimoTheme.js' (src/styles/WimoTheme.js) as shown
 
 ![material_UI_themes_2](https://preview.ibb.co/b0uEDx/material_ui_themes_2.png)
 
