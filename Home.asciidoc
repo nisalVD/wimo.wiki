@@ -1,1 +1,3 @@
+# Link
 * [Basic Documentation on how to change OAuth2 API Key](https://github.com/nisalVD/wimo/wiki/Basic-documentation-on-how-to-change-OAuth2-API-Key)
+* [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
