@@ -1,1 +1,1 @@
-To display a link, put the text you want to display in quotes, then a colon (:), then the URL after the colon. For example "GitHub":https://github.com/ will appear as GitHub.
+https://github.com/nisalVD/wimo/wiki/Basic-documentation-on-how-to-change-OAuth2-API-Key
