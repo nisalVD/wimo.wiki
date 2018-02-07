@@ -6,7 +6,7 @@ _**NOTE: It is preferable to use SVG files while customising your images as they
 
 You can select from the colours offered by Material-UI Color Palette http://www.material-ui.com/#/customization/colors
 
-[material_UI_themes_1](https://preview.ibb.co/cePgtx/material_ui_themes_1.png)
+![material_UI_themes_1](https://preview.ibb.co/cePgtx/material_ui_themes_1.png)
 
 Set the colour of your choice in 'WimoTheme.js' as shown
 
