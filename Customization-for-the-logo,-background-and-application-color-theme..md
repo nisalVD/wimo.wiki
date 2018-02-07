@@ -6,33 +6,27 @@ _**NOTE: It is preferable to use SVG files while customising your images as they
 
 You can select from the colours offered by Material-UI Color Palette http://www.material-ui.com/#/customization/colors
 
-[url=https://ibb.co/gu1SYx][img]https://preview.ibb.co/cePgtx/material_ui_themes_1.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+[material_UI_themes_1](https://preview.ibb.co/cePgtx/material_ui_themes_1.png)
 
 Set the colour of your choice in 'WimoTheme.js' as shown
 
-[url=https://ibb.co/gGGi6H][img]https://preview.ibb.co/b0uEDx/material_ui_themes_2.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+![material_UI_themes_2](https://preview.ibb.co/b0uEDx/material_ui_themes_2.png)
 
 Be sure to add the color in the import section at the head of the page
 
-[url=https://ibb.co/i6gVLc][img]https://preview.ibb.co/kHssYx/material_ui_themes_3.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+![material_UI_themes_3](https://preview.ibb.co/kHssYx/material_ui_themes_3.png)
 
 See your results!
 
-[url=https://imgbb.com/][img]https://image.ibb.co/idzT6H/material_ui_themes_4.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+![material_UI_themes_4](https://image.ibb.co/idzT6H/material_ui_themes_4.png)
 
 Alternatively can enter RGB or Hex value strings to change the color of the various components, this does not require an entry in the header.
 
-[url=https://ibb.co/dGGEfc][img]https://preview.ibb.co/fpsn0c/material_ui_themes_5.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+![material_UI_themes_5](https://preview.ibb.co/fpsn0c/material_ui_themes_5.png)
 
 Results:
 
-[url=https://ibb.co/d6Pd6H][img]https://preview.ibb.co/mhdS0c/material_ui_themes_6.png[/img][/url]
-[url=https://imgbb.com/]image uploader[/url]
+![material_UI_themes_6](https://preview.ibb.co/mhdS0c/material_ui_themes_6.png)
 
 ## Customization of login page (Login.js)---
 ### Changing the Logo
