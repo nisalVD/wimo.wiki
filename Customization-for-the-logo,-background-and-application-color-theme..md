@@ -2,13 +2,13 @@
 
 _**NOTE: It is preferable to use SVG files while customising your images as they scale properly with the various components. PNGs and JPGs will likely produce undesirable results.**_
 
-## Material UI Theme Customisation---
+## Material UI Theme Customisation
 
 You can select from the colours offered by Material-UI Color Palette http://www.material-ui.com/#/customization/colors
 
 ![material_UI_themes_1](https://preview.ibb.co/cePgtx/material_ui_themes_1.png)
 
-Set the colour of your choice in 'WimoTheme.js' as shown
+Set the colour of your choice in 'WimoTheme.js' (src/styles/WimoTheme.js) as shown
 
 ![material_UI_themes_2](https://preview.ibb.co/b0uEDx/material_ui_themes_2.png)
 
@@ -28,7 +28,7 @@ Results:
 
 ![material_UI_themes_6](https://preview.ibb.co/mhdS0c/material_ui_themes_6.png)
 
-## Customization of login page (Login.js)---
+## Customisation of login page (Login.js)
 ### Changing the Logo
 
 - Put your image file into ‘**src/imgs**’. Open the ‘Login.js’ file (src/pages/Login.js) and change **line 10**. 
@@ -56,21 +56,21 @@ Line 62 put color hex code (don’t forget to put  “ ”)
 
 Example -->  backgroundColor = **“#C8C8C8”**
 
-## Customization of Navbar ---
+## Customisation of Navbar
 - Put your image file into ‘**src/imgs**’. Open the ‘NavBar.js’ file (src/components/molecules/NavBar.js) and change **line 9**.
 
 ![navbarlLine9](https://preview.ibb.co/nvo0Lc/navbar_Page_Line9.jpg)
 
 Example --> import logo from "../../imgs/**example.jpg**"; (replace to your logo image file name)
 
-##Customize Device Display Settings
+## Customise Device Display Settings
 
 To access the display settings for the device, click the cog icon on the right-hand-side of the current status bar, just under the device name. 
-[url=https://ibb.co/ffv70c][img]https://preview.ibb.co/chSy6H/device_display_settings_1.png[/img][/url]
+![device_display_settings_1](https://preview.ibb.co/chSy6H/device_display_settings_1.png)
 
 A popup menu will appear on the right hand side
 
-[url=https://ibb.co/hjoS0c][img]https://preview.ibb.co/fBDufc/device_display_settings_2.png[/img][/url]
+![device_display_settings_2](https://preview.ibb.co/fBDufc/device_display_settings_2.png)
 
 You can rename your device by changing the text in the 'device name' field at the top. Click the named fields underneath to toggle the statistics you want to monitor on and off. 
 
