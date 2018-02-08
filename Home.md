@@ -1,1 +1,2 @@
 * [Basic documentation on how to change OAuth2 API Key](https://github.com/nisalVD/wimo/wiki/Basic-documentation-on-how-to-change-OAuth2-API-Key)
+*[Customisation for the logo, background and application color theme.]()
