@@ -43,10 +43,10 @@ _**NOTE: For the purposes of these demonstrations, the color 'purpleA200' (#E040
 | 'toolbar:' | 'backgroundColor: red800' |  |
 | 'raisedButton:' | 'primaryColor: red800' |  |
 | 'slider:' | 'selectionColor: red800' |  |
-| . | 'rippleColor: red800' |  |
+|  | 'rippleColor: red800' |  |
 | 'toggle:' | 'thumbOnColor: red800' |  |
-| . | 'thumbRequiredColor: red800' |  |
-| . | 'trackOnColor: 'rgba(200, 45, 45, 0.5)'' |  |
+|  | 'thumbRequiredColor: red800' |  |
+|  | 'trackOnColor: 'rgba(200, 45, 45, 0.5)'' |  |
 
 
 ## Customisation of login page (Login.js)
