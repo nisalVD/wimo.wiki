@@ -28,6 +28,27 @@ Results:
 
 ![material_UI_themes_6](https://preview.ibb.co/mhdS0c/material_ui_themes_6.png)
 
+### List of Material UI Customisation Options
+
+_**NOTE: For the purposes of these demonstrations, the color 'purpleA200' (#E040FB) will be used to modify these elements**_
+
+| Element | Sub-Element | Description |
+|---|---|---|
+| 'chip:' | 'backgroundColor: red50' |  |
+| 'circularProgress:' | 'color: red800' |  |
+| 'flatButton:' | 'primaryTextColor: red800' |  |
+| 'palette:' | 'textColor: red800' |  |
+| 'tabs:' | 'backgroundColor: red800' |  |
+| 'textField:' | 'focusColor: red800' |  |
+| 'toolbar:' | 'backgroundColor: red800' |  |
+| 'raisedButton:' | 'primaryColor: red800' |  |
+| 'slider:' | 'selectionColor: red800' |  |
+| . | 'rippleColor: red800' |  |
+| 'toggle:' | 'thumbOnColor: red800' |  |
+| . | 'thumbRequiredColor: red800' |  |
+| . | 'trackOnColor: 'rgba(200, 45, 45, 0.5)'' |  |
+
+
 ## Customisation of login page (Login.js)
 ### Changing the Logo
 
