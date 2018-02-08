@@ -1,1 +1,1 @@
-* [Documentation on how to change OAuth Key](https://github.com/nisalVD/wimo/wiki/Basic-documentation-on-how-to-change-OAuth2-API-Key)
+* [Basic documentation on how to change OAuth2 API Key](https://github.com/nisalVD/wimo/wiki/Basic-documentation-on-how-to-change-OAuth2-API-Key)
