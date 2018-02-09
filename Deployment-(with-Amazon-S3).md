@@ -8,4 +8,6 @@
 ![amazon3](https://image.ibb.co/mkdS1H/s3_deployment_3.png)
 ![amazon4](https://preview.ibb.co/kTJugH/s3_deployment_4.png)
  
+There are a slew of other options that you may toggle if they are relevant for your purposes, otherwise skipping the other options should be fine.
+
 4. 
