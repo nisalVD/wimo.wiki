@@ -48,7 +48,7 @@ _**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C85
 |  | 'rippleColor: greenA700' | ![muiE8-2](https://image.ibb.co/g8ODrH/material_ui_element_8_2.png)|
 | 'toggle:' | 'thumbOnColor: greenA700' | ![muiE9-1](https://preview.ibb.co/mjPskc/material_ui_element_9_1.png)|
 |  | 'thumbRequiredColor: lightGreenA400' | Note: Deprecated??? |
-|  | 'trackOnColor: 'rgba(200, 45, 45, 0.5)'' | ![muiE9-2](https://preview.ibb.co/ipF4yx/material_ui_element_9_2.png)|
+|  | 'trackOnColor: 'greenA700' | ![muiE9-2](https://preview.ibb.co/ipF4yx/material_ui_element_9_2.png)|
 
 
 ## Customisation of login page (Login.js)
