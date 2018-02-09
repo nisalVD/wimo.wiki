@@ -1,5 +1,3 @@
-## Get Started
-
 1. Clone the project. git clone https://github.com/conctr/wimo.git.
 2. Run the setup script. just type `yarn`.
 3. Run the example app. `yarn start` This will run the automated build process, start up a webserver, and open the application in your default browser. When doing development with this kit, this command will continue watching all your files. Every time you make a change the code is rebuilt.
