@@ -1,5 +1,3 @@
-## Initial Machine Setup
-
 - Install Node 6.0.0 or greater - (7.0 or greater is recommended for optimal build performance). Need to run multiple versions of Node? Use nvm.
 - Install Git.
 - Disable safe write in your editor to assure hot reloading works properly.
