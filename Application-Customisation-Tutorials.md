@@ -37,7 +37,9 @@ _**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C85
 | 'chip:' | 'backgroundColor: greenA700' | ![muiE1](https://preview.ibb.co/jfMBdx/material_ui_element_1.png) |
 | 'circularProgress:' | 'color: greenA700' |![muiE2](https://image.ibb.co/ei8JQc/material_ui_element_2.png) Note: Cannot alter??? |
 | 'flatButton:' | 'primaryTextColor: greenA700' |![muiE3](https://preview.ibb.co/byKa5c/material_ui_element_3.png)|
-| 'palette:' | 'textColor: greenA700' | ![muiE4-1](https://image.ibb.co/hrdPyx/material_ui_element_4_1.png) ![muiE4-2](https://preview.ibb.co/kfwoQc/material_ui_element_4_2.png ![muiE4-3](https://preview.ibb.co/bvmYrH/material_ui_element_4_3.png)|
+| 'palette:' | 'textColor: greenA700' | ![muiE4-1](https://image.ibb.co/hrdPyx/material_ui_element_4_1.png)| 
+| | | ![muiE4-2](https://preview.ibb.co/kfwoQc/material_ui_element_4_2.png) |
+| | | ![muiE4-3](https://preview.ibb.co/bvmYrH/material_ui_element_4_3.png)|
 | 'tabs:' | 'backgroundColor: greenA700' | Note: Currently Unused |
 | 'textField:' | 'focusColor: greenA700' | ![muiE5](https://image.ibb.co/dfiJQc/material_ui_element_5.png)|
 | 'toolbar:' | 'backgroundColor: greenA700' | ![muiE6](https://preview.ibb.co/haJ2kc/material_ui_element_6.png)|
