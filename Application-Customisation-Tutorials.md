@@ -30,22 +30,22 @@ Results:
 
 ### List of Material UI Customisation Options
 
-_**NOTE: For the purposes of these demonstrations, the color 'purpleA200' (#E040FB) will be used to modify these elements**_
+_**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C853) will be used to modify these elements**_
 
 | Element | Sub-Element | Description |
 |---|---|---|
-| 'chip:' | 'backgroundColor: red50' |  |
-| 'circularProgress:' | 'color: red800' |  |
-| 'flatButton:' | 'primaryTextColor: red800' |  |
-| 'palette:' | 'textColor: red800' |  |
-| 'tabs:' | 'backgroundColor: red800' |  |
-| 'textField:' | 'focusColor: red800' |  |
-| 'toolbar:' | 'backgroundColor: red800' |  |
-| 'raisedButton:' | 'primaryColor: red800' |  |
-| 'slider:' | 'selectionColor: red800' |  |
-|  | 'rippleColor: red800' |  |
-| 'toggle:' | 'thumbOnColor: red800' |  |
-|  | 'thumbRequiredColor: red800' |  |
+| 'chip:' | 'backgroundColor: greenA700' | ![muiE1](https://preview.ibb.co/jfMBdx/material_ui_element_1.png) |
+| 'circularProgress:' | 'color: greenA700' | Note: Cannot alter??? |
+| 'flatButton:' | 'primaryTextColor: greenA700' |  |
+| 'palette:' | 'textColor: greenA700' |  |
+| 'tabs:' | 'backgroundColor: greenA700' | Note: Currently Unused |
+| 'textField:' | 'focusColor: greenA700' |  |
+| 'toolbar:' | 'backgroundColor: greenA700' |  |
+| 'raisedButton:' | 'primaryColor: greenA700' |  |
+| 'slider:' | 'selectionColor: greenA700' |  |
+|  | 'rippleColor: greenA700' |  |
+| 'toggle:' | 'thumbOnColor: greenA700' |  |
+|  | 'thumbRequiredColor: lightGreenA400' | Note: Deprecated??? |
 |  | 'trackOnColor: 'rgba(200, 45, 45, 0.5)'' |  |
 
 
