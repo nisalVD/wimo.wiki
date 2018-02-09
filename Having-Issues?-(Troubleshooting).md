@@ -1,5 +1,3 @@
-## Having Issues? (Troubleshooting)
-
 - Make sure you ran all steps in Get started including the initial machine setup.
 - Run yarn install - If you forget to do this, you'll see this: babel-node: command not found.
 - Install the latest version of Node. Or install Node 5.12.0 if you're having issues on Windows. Node 6 has issues on some Windows machines.
