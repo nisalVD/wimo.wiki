@@ -35,7 +35,7 @@ _**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C85
 | Element | Sub-Element | Description |
 |---|---|---|
 | 'chip:' | 'backgroundColor: greenA700' | ![muiE1](https://preview.ibb.co/jfMBdx/material_ui_element_1.png) |
-| 'circularProgress:' | 'color: greenA700' | Note: Cannot alter??? |
+| 'circularProgress:' | 'color: greenA700' |![muiE2]https://image.ibb.co/ei8JQc/material_ui_element_2.png Note: Cannot alter??? |
 | 'flatButton:' | 'primaryTextColor: greenA700' |  |
 | 'palette:' | 'textColor: greenA700' |  |
 | 'tabs:' | 'backgroundColor: greenA700' | Note: Currently Unused |
