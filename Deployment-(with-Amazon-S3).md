@@ -8,6 +8,34 @@
 ![amazon3](https://image.ibb.co/mkdS1H/s3_deployment_3.png)
 ![amazon4](https://preview.ibb.co/kTJugH/s3_deployment_4.png)
  
-There are a slew of other options that you may toggle if they are relevant for your purposes, otherwise skipping the other options should be fine.
+There are a slew of other options that you may toggle if they are relevant for your purposes, otherwise for the purposes of a simple deployment, continue following these instructions.
 
-4. 
+4. You should be on the overview page of your newly created bucket, select the properties tab.
+
+5. On the properties page, click on the static website hosting box
+
+From here, toggle 'Use this bucket to host a website' on. Enter 'index.html' for the Index document and the Error Document and press save.
+
+
+6. Click on the permissions tab, and click on bucket policy
+
+Enter the following code and press Save:
+
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AddPerm",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::**BucketName**/*"
+        }
+    ]
+}
+
+This enables external visitors to access and read the site, Amazon will provide warnings but for our purposes this will be fine.
+
+7. Back on the overview page, select 'Upload' and select/drag and drop files onto the field. Make sure your files are condensed and not too big. Running 'yarn build' is probably the best way to do this.
+
+8. Press Upload and you're done! Go to the permissions tab and select 'Static Website Hosting' to find your link (look for 'Endpoint:' at the top)
