@@ -10,7 +10,7 @@
  
 There are a slew of other options that you may toggle if they are relevant for your purposes, otherwise for the purposes of a simple deployment, continue following these instructions.
 
-4. You should be on the overview page of your newly created bucket, select the properties tab.
+4. You should be on the overview page of your newly created bucket, select the 'Properties' tab.
 
 ![amazon5](https://preview.ibb.co/nhThMS/s3_deployment_5.png)
 ![amazon6](https://preview.ibb.co/iGnFan/s3_deployment_6.png)
@@ -21,7 +21,7 @@ There are a slew of other options that you may toggle if they are relevant for y
 
 From here, toggle 'Use this bucket to host a website' on. Enter 'index.html' for the Index document and the Error Document and press save.
 
-6. Click on the permissions tab, and click on bucket policy
+6. Click on the permissions tab, and click on 'Bucket policy'
 
 ![amazon8](https://preview.ibb.co/eRG3d7/s3_deployment_8.png)
 
