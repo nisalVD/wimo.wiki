@@ -32,7 +32,7 @@ Results:
 
 _**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C853) will be used to modify these elements**_
 
-| Element | Sub-Element | Description |
+| Element | Sub-Element | Effect |
 |---|---|---|
 | 'chip:' | 'backgroundColor: greenA700' | ![muiE1](https://preview.ibb.co/jfMBdx/material_ui_element_1.png) |
 | 'circularProgress:' | 'color: greenA700' |![muiE2](https://image.ibb.co/ei8JQc/material_ui_element_2.png) Note: Cannot alter??? |
