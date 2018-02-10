@@ -47,7 +47,7 @@ This enables external visitors to access and read the site, Amazon will provide 
 7. Back on the overview page, select 'Upload' and select/drag and drop files onto the field. 
 
 ![amazon9](https://preview.ibb.co/jC5X5n/s3_deployment_9.png)
-![amazon10]https://preview.ibb.co/eM35rS/s3_deployment_10.png)
+![amazon10](https://preview.ibb.co/eM35rS/s3_deployment_10.png)
 
 Make sure your files are condensed and not too big. Running 'yarn build' is probably the best way to do this.
 
