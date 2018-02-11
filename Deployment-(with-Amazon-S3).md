@@ -10,6 +10,7 @@
  
 There are a slew of other options that you may toggle if they are relevant for your purposes, otherwise for the purposes of a simple deployment, continue following these instructions.
 
+
 4. You should be on the overview page of your newly created bucket, select the 'Properties' tab.
 
 ![amazon5](https://preview.ibb.co/nhThMS/s3_deployment_5.png)
