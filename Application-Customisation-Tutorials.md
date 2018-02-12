@@ -2,7 +2,7 @@
 
 _**NOTE: It is preferable to use SVG files while customising your images as they scale properly with the various components. PNGs and JPGs will likely produce undesirable results.**_
 
-## Material UI Theme Customisation
+## Material UI Theme Customisation (WimoTheme.js)
 
 You can select from the colours offered by Material-UI Color Palette http://www.material-ui.com/#/customization/colors
 
@@ -84,7 +84,7 @@ Line 62 put color hex code (don’t forget to put  “ ”)
 
 Example -->  backgroundColor = **“#C8C8C8”**
 
-## Customisation of Navbar
+## Customisation of Navbar (NavBar.js)
 - Put your image file into ‘**src/imgs**’. Open the ‘NavBar.js’ file (src/components/molecules/NavBar.js) and change **line 9**.
 
 ![navbarlLine9](https://preview.ibb.co/nvo0Lc/navbar_Page_Line9.jpg)
