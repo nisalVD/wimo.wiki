@@ -50,6 +50,11 @@ _**NOTE: For the purposes of these demonstrations, the color 'greenA700' (#00C85
 |  | 'thumbRequiredColor: lightGreenA400' | Note: Deprecated??? |
 |  | 'trackOnColor: 'greenA700' | ![muiE9-2](https://preview.ibb.co/ipF4yx/material_ui_element_9_2.png)|
 
+While not directly related to Material UI, you can alter the color of the 'Current Status' and 'Data Analysis' boxes through the CSS file 'Devices.scss' (src/styles/sass/components/organisms/Devices.scss)
+
+| Class | Property | Effect |
+|---|---|---|
+|.section-header| background-color:#00C853;| ![material_ui_element_10](https://preview.ibb.co/m0sZ5n/material_ui_element_10.png) ![img](https://preview.ibb.co/jzMVBS/material_ui_element_11.png)|
 
 ## Customisation of login page (Login.js)
 ### Changing the Logo
