@@ -106,5 +106,23 @@ You can also set alerts to the be sent to a specific phone number, you can toggl
 
 Be sure to press the 'Save' button to save your changes at the bottom when you're done, or cancel if you don't want to make changes and exit.
 
+## Customise the Spinner (CustomSpinner.js)
+
+Open 'CustomSpinner.js' (src/components/CustomSpinner.js) to modify the loading spinner for the app. 'React-spinkit' is used to accomodate custom spinners. Checkout the github page and demo page for them with these links
+
+**Github**
+https://github.com/KyleAMathews/react-spinkit
+
+**Demo Spinkit Spinners**
+http://kyleamathews.github.io/react-spinkit/
  
+![spinners2](https://preview.ibb.co/bLgVwS/spinners_2.png)
+
+Use the demo page to identify whatever spinner that you desire and substitute the 'name' property accordingly.
+
+![spinners1](https://preview.ibb.co/gvToi7/spinners_1.png)
+
+If you need to modify the properties of the spinners further, consult the 'CustomSpinner' SCSS file (src/styles/sass/components/CustomSpinner.scss)
+
+
 
